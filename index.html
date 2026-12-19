@@ -1,84 +1,79 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="data:,">
-  <title>Happitopia</title>
-  <meta name="description" content="Happitopiaのアプリ一覧。PDF Key、Private PDF Deck、みをつくしへのリンクを掲載しています。">
-  <link rel="stylesheet" href="./assets/site.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="description" content="Happitopiaのアプリ一覧。PDFの編集・保護、応募と選考の管理。">
+<title>Happitopia — アプリ一覧</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header class="site-header">
-      <a class="brand" href="./" aria-label="Happitopia home">Happitopia</a>
-      <nav aria-label="アプリ">
-        <a href="./pdf-key-site/">PDF Key</a>
-        <a href="./private-pdf-deck-site/">PDF Deck</a>
-        <a href="./miwotsukushi/">みをつくし</a>
-      </nav>
-    </header>
-
-    <section class="intro" aria-labelledby="main-title">
-      <p class="eyebrow">Small apps for practical days</p>
-      <h1 id="main-title">書類と仕事の流れを、手元で軽く整える。</h1>
-      <p class="lead">Happitopiaは、PDFの保護、PDFページ整理、応募・選考管理のための小さなアプリを作っています。必要な作業だけを、すぐ手元で進められる道具です。</p>
-    </section>
-
-    <section class="apps" aria-label="アプリ一覧">
-      <article class="app-card pdf-key">
-        <a class="media-link" href="./pdf-key-site/" aria-label="PDF Keyのサイトを開く">
-          <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/31/cc/4d31cc54-0cee-faba-8c77-1879185ce8c9/en_01_password_lock.png/600x1300bb.webp" alt="PDF Keyのパスワード設定画面" loading="eager">
-        </a>
-        <div class="app-copy">
-          <p class="tag">iPhone</p>
-          <h2>PDF Key</h2>
-          <p>メールで送る前のPDF、共有フォルダに置く書類、あとから開いてほしい資料に。PDFを選んで、パスワードを入れて、すぐ共有できます。</p>
-          <div class="links">
-            <a class="store" href="https://apps.apple.com/us/app/pdf-key/id6782367129">App Storeで見る</a>
-            <a href="./pdf-key-site/">トップ</a>
-            <a href="./pdf-key-site/privacy.html">プライバシーポリシー</a>
-          </div>
-        </div>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="shell bar">
+  <a class="wordmark" href="./">Happitopia<span>.</span></a>
+  <nav aria-label="メインナビゲーション"><a href="#apps">アプリ</a><a href="#studio">このサイトについて</a></nav>
+</header>
+<main id="main" class="shell">
+  <section class="intro" aria-labelledby="heading">
+    <div><p class="kicker">HAPPITOPIA SOFTWARE</p>
+    <h1 id="heading">仕事と暮らしの<br>アプリ。</h1></div>
+    <p class="intro-note">PDFを整理する。<br>送る書類にパスワードをかける。<br>応募先と選考状況をまとめる。<br>必要なアプリを、ここから。</p>
+  </section>
+  <section id="apps" aria-labelledby="apps-title">
+    <div class="section-head"><h2 id="apps-title">アプリ一覧</h2><span lang="en">AVAILABLE NOW</span></div>
+    <article class="feature" aria-labelledby="deck-title">
+      <div class="feature-copy">
+        <p class="platform">Mac / iPad</p>
+        <h3 id="deck-title">Private<br class="desktop-break"> PDF Deck</h3>
+        <p>PDFを開いて、ページを並べ替え、必要な形で書き出す。ファイルをアップロードせずに、端末内で作業できます。</p>
+        <p class="fine">基本編集は無料。一部の機能はPro。</p>
+        <div class="links"><a class="button primary" href="apps/private-pdf-deck/">詳しく見る<span class="sr">：Private PDF Deck</span></a></div>
+      </div>
+      <figure class="feature-image">
+        <svg viewBox="0 0 580 395" role="img" aria-labelledby="diagram-title">
+          <title id="diagram-title">PDFのページを一覧に並べ、1枚を選択しているイメージ</title>
+          <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#323c44"/></pattern></defs>
+          <path fill="url(#grid)" d="M0 0h580v395H0z"/>
+          <rect x="48" y="54" width="484" height="286" rx="12" fill="#f3f4ee" stroke="#88949e" stroke-width="2"/>
+          <path d="M49 90h482" stroke="#b9c0bd"/><circle cx="68" cy="72" r="4" fill="#a83323"/><circle cx="82" cy="72" r="4" fill="#bdc4bd"/><circle cx="96" cy="72" r="4" fill="#bdc4bd"/>
+          <path d="M72 109h62v207H72z" fill="#e1e6df"/><path d="M84 130h34m-34 19h24m-24 19h34" stroke="#87988b" stroke-width="4" stroke-linecap="round"/>
+          <g fill="#fff" stroke="#c6ccc6"><rect x="158" y="130" width="97" height="130" rx="4"/><rect x="275" y="130" width="97" height="130" rx="4"/><rect x="392" y="130" width="97" height="130" rx="4"/></g>
+          <rect x="270" y="125" width="107" height="140" rx="7" fill="none" stroke="#a83323" stroke-width="3"/>
+          <path d="M177 153h45m-45 14h59m-59 12h50m-50 12h58m60-38h48m-48 14h58m-58 13h47m71-27h50m-50 14h57m-57 12h45m-45 12h57" stroke="#939ea1" stroke-width="3" stroke-linecap="round"/>
+          <path d="M293 227v-27h59v27z" fill="#dce8dc"/><path d="m300 221 14-9 12 4 17-12" fill="none" stroke="#527158" stroke-width="3"/>
+          <path d="M186 279h39m79 0h39m77 0h39" stroke="#929f98" stroke-width="4" stroke-linecap="round"/>
+          <path d="M326 242l17 47 6-18 18-6z" fill="#a83323" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M162 308h327" stroke="#d3d8d1"/>
+        </svg>
+        <figcaption>PDFのページ整理イメージ（実際の画面とは異なります）</figcaption>
+      </figure>
+    </article>
+    <div class="app-pair">
+      <article class="compact" aria-labelledby="key-title">
+        <div class="app-icon pdf" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M8 5h14l6 6v20H8zM22 5v7h6M14 18h8m-8 5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+        <p class="platform">iPhone</p><h3 id="key-title">PDF Key</h3>
+        <p>送る前のPDFに、開くためのパスワードを設定する。保護だけをしたいときのアプリです。</p>
+        <a class="button outline" href="apps/pdf-key/">詳しく見る<span class="sr">：PDF Key</span></a>
       </article>
-
-      <article class="app-card pdf-deck">
-        <a class="media-link" href="./private-pdf-deck-site/" aria-label="Private PDF Deckのサイトを開く">
-          <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/d5/10/c2d510ff-5700-692e-33be-9572f226e3da/01-grid.png/960x720bb.webp" alt="Private PDF Deckのサムネイルグリッド画面" loading="eager">
-        </a>
-        <div class="app-copy">
-          <p class="tag">Mac / iPad</p>
-          <h2>Private PDF Deck</h2>
-          <p>契約書、スキャン資料、配布用PDFをアップロードせずに整理。ページの並べ替え、結合、分割、トリミング、OCR、書き出しまで一つの作業台で。</p>
-          <div class="links">
-            <a class="store" href="https://apps.apple.com/us/app/private-pdf-deck/id6779163815">App Storeで見る</a>
-            <a href="./private-pdf-deck-site/">トップ</a>
-            <a href="./private-pdf-deck-site/privacy-ja.html">プライバシーポリシー</a>
-          </div>
-        </div>
+      <article class="compact" aria-labelledby="mio-title">
+        <div class="app-icon mio" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M10 8h16v21H10zM14 5h8v6h-8zm0 12h8m-8 5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+        <p class="platform">iPhone</p><h3 id="mio-title">みをつくし</h3>
+        <p>応募先と選考状況をひとまとめに。就職・転職活動で、どこまで進んだかを見返せます。</p>
+        <a class="button outline" href="apps/miwotsukushi/">詳しく見る<span class="sr">：みをつくし</span></a>
       </article>
-
-      <article class="app-card miwotsukushi">
-        <a class="media-link" href="./miwotsukushi/" aria-label="みをつくしのサイトを開く">
-          <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/d0/ba/67d0bab9-6cb5-f864-91c9-89d5495adc36/jp_01_home.png/600x1300bb.webp" alt="みをつくしの応募カード一覧画面" loading="eager">
-        </a>
-        <div class="app-copy">
-          <p class="tag">iPhone</p>
-          <h2>みをつくし</h2>
-          <p>求人サイト、エージェント、直接応募で散らばる情報をカードに集約。求人票、やりとり、面接予定、次アクションを迷子にしません。</p>
-          <div class="links">
-            <a class="store" href="https://apps.apple.com/us/app/%E3%81%BF%E3%82%92%E3%81%A4%E3%81%8F%E3%81%97/id6785158955">App Storeで見る</a>
-            <a href="./miwotsukushi/">トップ</a>
-            <a href="./miwotsukushi/privacy/">プライバシーポリシー</a>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <footer>
-      <p>&copy; 2026 Happitopia</p>
-      <a href="mailto:contact.tabitabijourney@gmail.com">contact.tabitabijourney@gmail.com</a>
-    </footer>
-  </main>
+    </div>
+  </section>
+  <section class="coming" aria-labelledby="stamp-title">
+    <div class="coming-meta"><p class="kicker">IN DEVELOPMENT</p><span>開発中</span></div>
+    <div><h2 id="stamp-title">印つづり</h2><p>PDFや画像への押印と、押印履歴の管理。Windows・Mac向けに開発中です。</p></div>
+    <a class="button outline" href="apps/in-tsuzuri/">詳しく見る<span class="sr">：印つづり</span></a>
+  </section>
+  <section id="studio" class="studio" aria-labelledby="studio-title">
+    <h2 id="studio-title">このサイトについて</h2>
+    <div><p>Happitopiaのアプリをまとめた案内サイトです。製品ページでできることを確認し、配信中のアプリは各ストアから入手できます。</p></div>
+  </section>
+</main>
+<footer class="shell footer"><a class="wordmark" href="./">Happitopia<span>.</span></a><a href="#main">ページ上部に戻る</a></footer>
 </body>
 </html>
