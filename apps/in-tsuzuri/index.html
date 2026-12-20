@@ -1,14 +1,37 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="PDFや画像への押印と、その履歴の管理をひとつにするデスクトップアプリを開発しています。"><title>印つづり | Happitopia</title><link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css"></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="PDFや画像に印を押し、いつ・どの書類に押したかを台帳に残せる、Windows・Mac向けの電子押印アプリ。"><title>印つづり | Happitopia</title><link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css"></head>
 <body><a class="skip" href="#main">本文へ移動</a><header class="shell bar"><a class="wordmark" href="../../">Happitopia<span>.</span></a><nav aria-label="メインナビゲーション"><a href="../../#apps">アプリ一覧</a></nav></header>
 <main id="main" class="shell">
 <nav class="crumb" aria-label="パンくず"><a href="../../#apps">アプリ一覧</a><span aria-current="page">印つづり</span></nav>
 <section class="product-intro" aria-labelledby="app-title">
-<div class="product-copy"><p class="kicker">Windows / Mac 向けに開発中</p><h1 id="app-title">印つづり</h1><p class="product-lead">押印と、その記録をひとつに。</p><p>PDFや画像への押印と、その履歴の管理をひとつにするデスクトップアプリを開発しています。</p><p class="fine">未公開。配信先・公開日は未定です。</p><div class="links"></div></div>
-<div class="detail-sign paper-stamp" aria-hidden="true"><span>㊞</span><i></i><i></i></div>
+<div class="product-copy"><p class="kicker">Windows / Mac</p><h1 id="app-title">印つづり</h1><p class="product-lead">押す。その記録も、残す。</p><p>見積書、請求書、社内の確認書類。PDFや画像に印影を置き、押した書類とその記録をまとめて管理できます。</p>
+<div class="links"><button class="button store-pending" type="button" disabled><span class="sr">ストア：</span>開発中</button><a class="text-link" href="#workflow">使い方を見る</a></div></div>
+<figure class="seal-figure">
+  <div class="seal-scene" aria-hidden="true">
+    <div class="seal-docket"><span>見積書</span><i></i><i></i><i></i><b>確認</b></div>
+    <div class="seal-ledger"><span>押印台帳</span><div><strong>見積書.pdf</strong><small>確認印</small></div><div><strong>請求書.pdf</strong><small>確認印</small></div></div>
+  </div>
+  <figcaption>押印した書類と履歴のイメージ。実際の画面とは異なります。</figcaption>
+</figure>
 </section>
-<section class="product-facts" aria-labelledby="facts"><h2 id="facts">開発している機能</h2><ul><li><h3>帳票に印を入れる</h3><p>PDFや画像を開き、印影を配置する作業を想定しています。</p></li><li><h3>押印の履歴を残す</h3><p>あとから押印した記録を見返せるようにする予定です。</p></li></ul></section>
-<section id="support" class="product-facts" aria-labelledby="support-title"><h2 id="support-title">アプリのサポート</h2><div><p>開発中の印つづりに関するご質問・ご意見はこちらへ。</p><p><a href="mailto:support@happitopia.net?subject=%5B%E5%8D%B0%E3%81%A4%E3%81%A5%E3%82%8A%5D%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">support@happitopia.net</a></p></div></section>
+<section id="workflow" class="product-facts" aria-labelledby="workflow-title">
+<h2 id="workflow-title">押印の流れ</h2>
+<ol class="seal-steps">
+<li><h3>使う印影を登録</h3><p>用意した印影を登録し、書類に合わせて大きさや濃さを調整します。</p></li>
+<li><h3>書類を開いて、印を置く</h3><p>PDF・PNG・JPEGを開き、プレビューでページと位置を確認してから押印します。</p></li>
+<li><h3>別名で保存し、台帳で確認</h3><p>原本はそのまま。押印済みファイルを保存し、日時や文書名、使った印影を履歴で見返せます。</p></li>
+</ol></section>
+<section class="product-facts" aria-labelledby="facts"><h2 id="facts">毎回の作業を減らす</h2><ul>
+<li><h3>よく使う位置を呼び出す</h3><p>Windowsでは、同じ様式の帳票に使う押印位置を保存して呼び出せます。</p></li>
+<li><h3>履歴を探して、必要なら共有</h3><p>押印の履歴は端末に残ります。Windowsでは履歴の検索やCSV書き出しにも対応。必要に応じて、指定したGoogleスプレッドシートに履歴を記録できます。使える連携方式はOSやバージョンによって異なります。</p></li>
+<li><h3>書類と印影は端末で処理</h3><p>Google連携は任意で、送るのは履歴の項目です。書類本体と印影画像は、連携先に送信しません。</p></li>
+</ul></section>
+<section class="product-facts" aria-labelledby="scope-title"><h2 id="scope-title">使う前に</h2><ul>
+<li><h3>電子署名とは異なります</h3><p>印影を文書に加えるツールです。電子証明書による署名やタイムスタンプの付与は行いません。</p></li>
+<li><h3>大切な書類は原本を保管</h3><p>署名済み・パスワード付き・フォーム付きなど、扱えないPDFがあります。配布前には書き出したファイルをご確認ください。</p></li>
+</ul></section>
+<section id="support" class="product-facts" aria-labelledby="support-title"><h2 id="support-title">アプリのサポート</h2><div><p>印つづりの操作やデータの取り扱いについては、こちらへ。お問い合わせに書類本体や印影を添付しないでください。</p><p><a href="mailto:support@happitopia.net?subject=%5B%E5%8D%B0%E3%81%A4%E3%81%A5%E3%82%8A%5D%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">support@happitopia.net</a></p></div></section>
+<section id="legal" class="product-facts" aria-labelledby="legal-title"><h2 id="legal-title">プライバシーと利用規約</h2><div class="legal-links"><a href="privacy/">プライバシーポリシー</a><a href="terms/">利用規約</a></div></section>
 <nav class="other-apps" aria-label="ほかのHappitopiaアプリ"><h2>ほかのアプリ</h2><ul><li><a href="../private-pdf-deck/">Private PDF Deck</a></li><li><a href="../pdf-key/">PDF Key</a></li><li><a href="../miwotsukushi/">みをつくし</a></li></ul></nav>
 </main><footer class="shell footer"><a class="wordmark" href="../../">Happitopia<span>.</span></a><a href="../../#apps">アプリ一覧へ戻る</a></footer>
 </body></html>
