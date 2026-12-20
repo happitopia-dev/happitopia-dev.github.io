@@ -7,12 +7,12 @@
 <title>Happitopia — アプリ一覧</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-</head>
+<script defer src="/assets/language.js?v=1"></script></head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
 <header class="shell bar">
   <a class="wordmark" href="./">Happitopia<span>.</span></a>
-  <nav aria-label="メインナビゲーション"><a href="#apps">アプリ</a><a href="#studio">このサイトについて</a></nav>
+  <nav aria-label="メインナビゲーション"><a href="#apps">アプリ</a><a href="#studio">このサイトについて</a><button class="language-switch" type="button" data-language-switch lang="en" hidden>English</button></nav>
 </header>
 <main id="main" class="shell">
   <section class="intro" aria-labelledby="heading">
@@ -76,5 +76,76 @@
 <section id="support" class="product-facts" aria-labelledby="support-title"><h2 id="support-title">お問い合わせ</h2><div><p>Happitopiaのアプリに関するご質問・ご意見はこちらへ。</p><p><a href="mailto:support@happitopia.net">support@happitopia.net</a></p></div></section>
 </main>
 <footer class="shell footer"><a class="wordmark" href="./">Happitopia<span>.</span></a><a href="#main">ページ上部に戻る</a></footer>
+
+<template id="english-content" data-title="Happitopia — Apps" data-description="Happitopia apps for editing and protecting PDFs, stamping documents, and tracking job applications.">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell bar">
+  <a class="wordmark" href="./">Happitopia<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#apps">Apps</a><a href="#studio">About</a><button class="language-switch" type="button" data-language-switch lang="ja" hidden>日本語</button></nav>
+</header>
+<main id="main" class="shell">
+  <section class="intro" aria-labelledby="heading">
+    <div><p class="kicker">HAPPITOPIA SOFTWARE</p>
+    <h1 id="heading">Apps for work<br> and everyday life.</h1></div>
+    <p class="intro-note">Organize a PDF.<br> Protect a document before you send it.<br> Keep track of job applications.<br> Find the tool you need below.</p>
+  </section>
+  <section id="apps" aria-labelledby="apps-title">
+    <div class="section-head"><h2 id="apps-title">Apps</h2><span lang="en">AVAILABLE NOW</span></div>
+    <article class="feature" aria-labelledby="deck-title">
+      <div class="feature-copy">
+        <p class="platform">Mac / iPad</p>
+        <h3 id="deck-title">Private<br class="desktop-break"> PDF Deck</h3>
+        <p>Open a PDF, rearrange its pages, and export what you need. Everything happens on your device, with no file uploads.</p>
+        <p class="fine">Basic editing is free. Some features require Pro.</p>
+        <div class="links"><a class="button primary" href="apps/private-pdf-deck/">Learn more<span class="sr">：Private PDF Deck</span></a></div>
+      </div>
+      <figure class="feature-image">
+        <svg viewBox="0 0 580 395" role="img" aria-labelledby="diagram-title">
+          <title id="diagram-title">Illustration of a PDF page grid with one page selected</title>
+          <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#323c44"/></pattern></defs>
+          <path fill="url(#grid)" d="M0 0h580v395H0z"/>
+          <rect x="48" y="54" width="484" height="286" rx="12" fill="#f3f4ee" stroke="#88949e" stroke-width="2"/>
+          <path d="M49 90h482" stroke="#b9c0bd"/><circle cx="68" cy="72" r="4" fill="#a83323"/><circle cx="82" cy="72" r="4" fill="#bdc4bd"/><circle cx="96" cy="72" r="4" fill="#bdc4bd"/>
+          <path d="M72 109h62v207H72z" fill="#e1e6df"/><path d="M84 130h34m-34 19h24m-24 19h34" stroke="#87988b" stroke-width="4" stroke-linecap="round"/>
+          <g fill="#fff" stroke="#c6ccc6"><rect x="158" y="130" width="97" height="130" rx="4"/><rect x="275" y="130" width="97" height="130" rx="4"/><rect x="392" y="130" width="97" height="130" rx="4"/></g>
+          <rect x="270" y="125" width="107" height="140" rx="7" fill="none" stroke="#a83323" stroke-width="3"/>
+          <path d="M177 153h45m-45 14h59m-59 12h50m-50 12h58m60-38h48m-48 14h58m-58 13h47m71-27h50m-50 14h57m-57 12h45m-45 12h57" stroke="#939ea1" stroke-width="3" stroke-linecap="round"/>
+          <path d="M293 227v-27h59v27z" fill="#dce8dc"/><path d="m300 221 14-9 12 4 17-12" fill="none" stroke="#527158" stroke-width="3"/>
+          <path d="M186 279h39m79 0h39m77 0h39" stroke="#929f98" stroke-width="4" stroke-linecap="round"/>
+          <path d="M326 242l17 47 6-18 18-6z" fill="#a83323" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M162 308h327" stroke="#d3d8d1"/>
+        </svg>
+        <figcaption>Illustration of PDF page organization, not a screenshot.</figcaption>
+      </figure>
+    </article>
+    <div class="app-pair">
+      <article class="compact" aria-labelledby="key-title">
+        <div class="app-icon pdf" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M8 5h14l6 6v20H8zM22 5v7h6M14 18h8m-8 5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+        <p class="platform">iPhone</p><h3 id="key-title">PDF Key</h3>
+        <p>Set a password to open a PDF before you send it. No page editing required.</p>
+        <a class="button outline" href="apps/pdf-key/">Learn more<span class="sr">：PDF Key</span></a>
+      </article>
+      <article class="compact" aria-labelledby="mio-title">
+        <div class="app-icon mio" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M10 8h16v21H10zM14 5h8v6h-8zm0 12h8m-8 5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+        <p class="platform">iPhone</p><h3 id="mio-title">Miwotsukushi</h3>
+        <p>Keep your job applications and their current stages together, so you always know where things stand.</p>
+        <a class="button outline" href="apps/miwotsukushi/">Learn more<span class="sr">: Miwotsukushi</span></a>
+      </article>
+    </div>
+  </section>
+  <section class="coming" aria-labelledby="stamp-title">
+    <div class="coming-meta"><p class="kicker">DESKTOP APP</p><span>Windows / Mac</span></div>
+    <div><h2 id="stamp-title">In Tsuzuri</h2><p>Stamp PDFs and images and keep a log of what you stamped and when.</p></div>
+    <a class="button outline" href="apps/in-tsuzuri/">Learn more<span class="sr">: In Tsuzuri</span></a>
+  </section>
+  <section id="studio" class="studio" aria-labelledby="studio-title">
+    <h2 id="studio-title">About</h2>
+    <div><p>Explore Happitopia’s apps and find out what each one does. Follow the store link for any app currently available.</p></div>
+  </section>
+<section id="support" class="product-facts" aria-labelledby="support-title"><h2 id="support-title">Contact</h2><div><p>Questions or feedback about a Happitopia app? Get in touch.</p><p><a href="mailto:support@happitopia.net">support@happitopia.net</a></p></div></section>
+</main>
+<footer class="shell footer"><a class="wordmark" href="./">Happitopia<span>.</span></a><a href="#main">Back to top</a></footer>
+
+</template>
 </body>
 </html>
