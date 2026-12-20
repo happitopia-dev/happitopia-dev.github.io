@@ -3,7 +3,7 @@ Root GitHub Pages site for app-ads.txt
 
 ## Languages
 
-The homepage has one canonical URL, `/`, with English shown first and an optional in-page Japanese switch. App detail, terms, and privacy pages have static English URLs under `/apps/` and Japanese URLs under `/ja/apps/`. Keep both app versions in sync, give them self-canonicals and reciprocal hreflang links, and list both in the sitemap. Navigation to the homepage always uses `/`.
+The homepage has one canonical URL, `/`, with English shown first and an optional in-page Japanese switch. App detail, terms, and privacy pages have static English URLs under `/en/apps/` and Japanese URLs under `/ja/apps/`. Keep both app versions in sync, give them self-canonicals and reciprocal hreflang links, and list both in the sitemap. Navigation to the homepage always uses `/`. Former `/apps/` URLs forward to the matching English page and are omitted from the sitemap.
 
 ## Search metadata
 
