@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="印つづりのプライバシーポリシー。"><title>プライバシーポリシー | 印つづり | Happitopia</title>
+<link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="https://happitopia.net/ja/apps/in-tsuzuri/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Happitopia">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://happitopia.net/ja/apps/in-tsuzuri/privacy/">
+<meta property="og:title" content="プライバシーポリシー | 印つづり | Happitopia">
+<meta property="og:description" content="印つづりのプライバシーポリシー。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Happitopia","item":"https://happitopia.net/"},{"@type":"ListItem","position":2,"name":"印つづり","item":"https://happitopia.net/ja/apps/in-tsuzuri/"},{"@type":"ListItem","position":3,"name":"プライバシーポリシー","item":"https://happitopia.net/ja/apps/in-tsuzuri/privacy/"}]}]}</script>
+<link rel="alternate" hreflang="ja" href="https://happitopia.net/ja/apps/in-tsuzuri/privacy/">
+<link rel="alternate" hreflang="en" href="https://happitopia.net/apps/in-tsuzuri/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://happitopia.net/apps/in-tsuzuri/privacy/">
+</head>
+<body><a class="skip" href="#main">本文へ移動</a>
+<header class="shell bar"><a class="wordmark" href="/">Happitopia<span>.</span></a><nav aria-label="メインナビゲーション"><a href="/#apps">アプリ一覧</a><a class="language-switch" lang="en" hreflang="en" href="/apps/in-tsuzuri/privacy/">English</a></nav></header>
+<main id="main" class="shell">
+<nav class="crumb" aria-label="パンくず"><a href="../">印つづり</a><span aria-current="page">プライバシーポリシー</span></nav>
+<article class="legal-doc"><header><p class="kicker">印つづり</p><h1>プライバシーポリシー</h1><p>このページは、Happitopiaが提供する電子押印アプリ「印つづり」でのデータの取り扱いを説明します。連携に対応する機能は、OSやバージョンによって異なります。</p></header>
+<p>最終更新：<time datetime="2026-12-20">2026年12月20日</time></p>
+<section><h2>端末で扱うデータ</h2><p>印つづりは、選択したPDF・画像と登録した印影を端末上で処理します。通常の押印にHappitopiaのアカウントは不要です。アプリは書類の本文、印影画像、押印履歴、Googleの認証情報をHappitopiaへ送信せず、Happitopiaはこれらのアプリ内データを保有しません。</p><p>アプリは押印箇所ごとに履歴を端末へ記録します。Windows版では、日時、文書名、印影名、サイズ・不透明度、操作者、出力先、出力ファイルの照合用ハッシュ値、保存・送信状態、利用者が設定した項目などが記録されます。操作者名を設定していない場合は、連携で使用するGoogleメールアドレス、またはOSのログイン名が記録されます。書類本文や印影画像は台帳に含めません。PDFの開封・保存用パスワードは、文書を開いている間に使い、アプリ設定や履歴、連携先には保存しません。</p></section>
+<section><h2>任意のスプレッドシート連携</h2><p>履歴は通常、端末に残ります。利用者が保存先を設定し、自動送信をオンにして保存した場合は、押印時に履歴の文字情報とイベントIDが指定先へ送信されます。Windows版は複数の保存先を設定できます。新しい保存先の設定画面では自動送信に初めからチェックが入っているため、保存前に送信先と設定を確認してください。</p><p>送信内容は日時、文書名、印影名、操作者などです。台帳項目の設定により、ファイルのパス、端末名や手入力した文字情報を含むことがあります。書類本体と印影画像は送信しません。送信できなかった履歴は、再送に備えて端末に残ります。</p>
+<h3>Googleでログインする方式（対応するWindows版）</h3><p>Googleから取得するアカウント識別子と確認済みメールアドレスは、ログインした利用者の識別と再送時のアカウント照合に使用します。メールアドレスは指定したシートの「Googleアカウント」列に記録され、操作者欄として台帳や、同時に設定した別の連携先に含まれることもあります。Googleのパスワードはアプリでは取得しません。連携用の認証情報は端末に暗号化して保存します。</p><p>アプリはGoogleスプレッドシートの読み書き権限を求めます。この権限はアカウントがアクセスできる他のシートにも及びますが、印つづりは利用者が指定したファイルだけにアクセスします。指定先のタブ、列見出し、イベントIDを読み取り、重複を防いで履歴を追記します。必要に応じてタブや列見出しを作成します。Google APIから取得した情報は、ここに記載した連携にのみ使用し、広告や販売には使いません。利用と転送は <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> の Limited Use 要件に従います。</p>
+<h3>Google Apps Script（GAS）方式</h3><p>利用者または組織の管理者が指定するウェブアプリへ、接続認証用のトークンと履歴を送信します。スクリプトの構成によっては複数のシートに履歴が記録されます。どの項目が誰に見えるかは、送信を有効にする前に管理者と確認してください。Googleのサービス側での取り扱いは <a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>をご確認ください。</p></section>
+<section><h2>保存したデータの管理・削除</h2><p>Windows版では、印影や設定を対応する共有ファイルに、履歴をCSVに書き出せます。設定の共有には、選んだ内容によってGASの接続情報が含まれますが、Googleログインの認証情報は含まれません。共有ファイルやCSV、そのコピーは利用者が管理してください。</p><p>自動送信は設定から停止できます。Googleからログアウトして設定を保存すると、端末のGoogle認証情報が削除されます。Google側のアクセス許可は、Googleアカウントの設定からも取り消せます。Windows版では、アンインストール時に端末の印影・設定・履歴・未送信分を削除するか選択できます。連携停止やアンインストールでは、すでに送信した行、出力した書類、共有ファイルやCSVは削除されません。それぞれの保存先で管理してください。</p></section>
+<section><h2>お問い合わせ</h2><p>お問い合わせでお送りいただいたメールアドレスと内容は、返信と問題の調査・解決のために使用します。書類、印影、パスワードや認証トークンは送らないでください。データの取り扱いに関するご質問は <a href="mailto:support@happitopia.net">support@happitopia.net</a> までご連絡ください。</p></section>
+</article><nav class="other-apps" aria-label="関連ページ"><a href="../">印つづりに戻る</a><a href="../terms/">利用規約</a></nav>
+</main><footer class="shell footer"><a class="wordmark" href="/">Happitopia<span>.</span></a><a href="/#apps">アプリ一覧へ戻る</a></footer>
+
+
+</body></html>
