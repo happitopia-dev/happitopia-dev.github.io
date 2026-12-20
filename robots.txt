@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Public website pages may be crawled for ChatGPT Search.
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://happitopia.net/sitemap.xml
